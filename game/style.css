@@ -1,0 +1,11 @@
+/* Amberwater Angler page shell: the canvas is the whole game. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #17283a; min-height: 100%; }
+body { display: grid; place-items: center; font-family: Georgia, 'Times New Roman', serif; }
+#stage { width: min(100vw, calc(100vh * 1.6)); line-height: 0; }
+#lake {
+  width: 100%; height: auto; display: block; background: #f6c177;
+  touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer;
+}
+#fallback { display: none; color: #ffe9c4; line-height: 1.5; padding: 24px; text-align: center; }
+noscript + #fallback { display: block; }
