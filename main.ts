@@ -1,3 +1,5 @@
+// Amberwater Angler — a cozy one-button fishing game: charge the cast, strike on the plunge,
+// feather the tension needle while the fish runs and leaps, and fill the day log before dusk.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
